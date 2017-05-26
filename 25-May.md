@@ -1,0 +1,3 @@
+On the 25th May 2017, the team joined the SSFM meeting to discuss details about the project.
+
+...
