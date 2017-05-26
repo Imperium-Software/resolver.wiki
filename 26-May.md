@@ -1,0 +1,1 @@
+Today we met with the lecturers to demonstrate that we have started with the project.
