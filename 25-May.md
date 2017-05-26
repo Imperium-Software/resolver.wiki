@@ -15,13 +15,17 @@ The team later joined the SSFM meeting to discuss further details about the proj
 - An updated fitness function for the genetic algorithm would be provided in pseudocode. This algorithm forms part of our design specification.
     - This fitness function will have to have its crossover element fine tuned.
     - It must also take the borderlines of each section of the chromosome into account.
+        - Pre-calculate the breaks of the elements within the chromosome.
         - These elements include: 1) System to be checked 2) Property to be checked 3) Formula representation(?)
     - We should have a bit flipping parameter that alters the likelihood of a bit being mutated.
     - We will be using a genetic algorithm known as FlipGA which is a dumbed down GA
         - We will be using a bit-string to represent our SAT clauses
+        - There will be no copies of bits in the string.
         - We should take into account the frequencey of atoms to inhance the functionality of the bit-flipping probability and its effect on the solution space.
 - Once our code is implemented we should test our results against provided research paper and its provided algorithms.
 - We should implement Taboo Searching so the system is able to backtrack if evolutionary bottleneck occurs. i.e track history.
         - So improved GA embedded in taboo search.
 - if there is time it would be nice to also evolve fitness function
         - simulate akneeling(?)
+- Neither Cluster nor paralization is required.
+- Tool chain consists of Java programs.
