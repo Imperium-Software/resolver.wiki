@@ -14,7 +14,7 @@ We talked about the user interface. We raised some features that would be benefi
 - playground
 - application settings
 
-We
+We talked about branching conventions in our Git repository.
 
 We talked about the cycle length for our agile project management, and agreed (for the time being) on 2 weeks. We also allocated teams for the sub-tasks of the project, as follows:
 
@@ -29,5 +29,8 @@ We finished by allocating tasks for the next sprint/cycle by team:
     - more domain modeling
     - get in contact with Matthias to ask for help with SOFL
 - **GA**
+    - Benchmark libraries
 - **Interface**
+    - Design and prototypes in Electron
 - **Server**
+    - Make minimal base-server
