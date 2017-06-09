@@ -1,0 +1,1 @@
+Today we met as a group to discuss implementation details.
