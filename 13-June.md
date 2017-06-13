@@ -20,7 +20,7 @@ Takes an Individual and the index of a bit as arguments and returns an integer i
 
 The population is to be stored as a list of Individuals sorted by fitness. This allows efficient selection of sub-population P' using Python's list slicing. We also discussed deviating from the proposed replacement policy by replacing the individual with the worst fitness rather than the oldest individual in the population. We will talk to Christoph about this and hear what he suggests.
 
-The formula to be solved is read in as a text file and is a CNF formula in DIMACS format. This formula is represented as a list of tuples, where each tuple is a clause. The number of atoms and number of clauses are made variables global to the GA, along with the formula.
+The formula to be solved is read in as a text file and is a CNF formula in DIMACS format (Visit https://fairmut3x.wordpress.com/2011/07/29/cnf-conjunctive-normal-form-dimacs-format-explained/ for a good explanation of the format). This formula is represented as a list of tuples, where each tuple is a clause. The number of atoms and number of clauses are made variables global to the GA, along with the formula.
 
 We proposed doing the following by Friday:
  - Regan implements the Individual class
