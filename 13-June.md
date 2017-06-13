@@ -22,6 +22,8 @@ The population is to be stored as a list of Individuals sorted by fitness. This 
 
 The formula to be solved is read in as a text file and is a CNF formula in DIMACS format (Visit https://fairmut3x.wordpress.com/2011/07/29/cnf-conjunctive-normal-form-dimacs-format-explained/ for a good explanation of the format). This formula is represented as a list of tuples, where each tuple is a clause. The number of atoms and number of clauses are made variables global to the GA, along with the formula.
 
+Some example DIMACS files can be found on this website: http://people.sc.fsu.edu/~jburkardt/data/cnf/cnf.html
+
 We proposed doing the following by Friday:
  - Regan implements the Individual class
  - Vignesh implements `sat()`, `eval()` and `improvement()`
