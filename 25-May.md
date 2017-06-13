@@ -11,7 +11,7 @@ Some positive caveats to our current design include:
 The team later joined the SSFM meeting to discuss further details about the project.
 
 - Dr. Gruner mentioned that our project should be integratable with the rest of their tool chain
-- GASA will act as our spec.
+- GASAT will act as our spec.
 - An updated fitness function for the genetic algorithm would be provided in pseudocode. This algorithm forms part of our design specification.
     - This fitness function will have to have its crossover element fine tuned.
     - It must also take the borderlines of each section of the chromosome into account.
