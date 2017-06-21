@@ -1,1 +1,6 @@
-This is where meeting minutes and important developments in meetings are recorded and discussed.
+This is where meeting minutes and important developments in meetings are recorded and discussed. The entries are listed below in chronological order:
+
+* [[25 May]]
+* [[26 May]]
+* [[9 June]]
+* [[13 June]]
