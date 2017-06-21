@@ -1,0 +1,1 @@
+This is the page where details of the server communication language are discussed.
