@@ -5,3 +5,4 @@ This is where meeting minutes and important developments in meetings are recorde
 * [[9 June]]
 * [[13 June]]
 * [[20 June]]
+* [[23 June]]
