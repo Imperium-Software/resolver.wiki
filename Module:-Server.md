@@ -15,9 +15,9 @@ A thread class that facilitates communication between a client and the server.
 * `server` - A reference to the server that is currently running.
 
 ### Class Methods
-* `run()` - The implementation of the run Thread 
-* `recv_from_client()` - Reads data sent by the client and pass it to the server's `process_message_from_client()`
-* `send_to_client(msg)` - Sends a message(msg) to the connected client
+* `run()` - The implementation of the inherited run method from the Thread class. It runs the `recv_from_client()` method in a thread. 
+* `recv_from_client()` - Reads data sent by the client and pass it to the server's `process_message_from_client()` method.
+* `send_to_client(msg)` - Sends a message(msg) to the connected client.
 * `kill()` - Closes the connection with the client.
 
 ## BColors
