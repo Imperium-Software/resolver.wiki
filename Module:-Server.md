@@ -7,9 +7,10 @@ The server listens for new incoming connections and creates a new thread for eac
 
 ## ClientThread
 A thread class that facilitates communication between a client and the server.
-
 ## BColors
-A simple class that defines console text formatting options as constants.
+A simple class that defines console text formatting options as constants. It is used to format the servers logs.
+
+### Constants
 * `HEADER` - text is coloured pink
 * `OKBLUE` - text is coloured blue
 * `OKGREEN` - text is coloured blue
