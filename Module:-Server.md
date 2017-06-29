@@ -7,9 +7,18 @@ The server listens for new incoming connections and creates a new thread for eac
 
 ### Class Fields
 * `socket` - The socket that accepts new connections from clients.
-* `thread_id_iter` - The field that keeps track of the next thread id to assign to a new ClientThread.
-* `lock` - A thread lock that 
-* `threads` - An array that holds references to all created ClientThreads.
+* `thread_id_iter` - The field that keeps track of the next thread ID to assign to a new _ClientThread_.
+* `lock` - A thread lock.
+* `threads` - An array that holds references to all created _ClientThread_'s.
+
+### Class Methods
+* `run()` - The implementation of the inherited run method from the Thread class. Listens for new connections and creates a ClientThread when a client connects and appends it to the _threads_ array.
+* `push_to_all(msg)` - Broadcasts a message(msg) to all connected clients.
+* `push_to_one(thread_id, msg)` - Sends a message to a single client provided the thread's id on which the connection to the client is open.
+* `process_message_from_client(msg)` - Passes a message to the DSL interpreter(or whatever the correct term for it is) to be interpreted.
+* `get_port()` - Returns the port on which the server is running on.
+* `remove_thread(thread_id)` - Sets a thread given its _thread_id_ in the _threads_ array to _None_ to mark it as closed.
+* `close()` - Terminates server operation.
 
 ## ClientThread
 A thread class that facilitates communication between a client and the server.
