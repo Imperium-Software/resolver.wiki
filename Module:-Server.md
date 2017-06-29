@@ -9,10 +9,10 @@ The server listens for new incoming connections and creates a new thread for eac
 A thread class that facilitates communication between a client and the server.
 
 ### Class Fields
-* `conn` - 
-* `thread_id` - 
-* `read_thread` -
-* `server` -
+* `conn` - A socket that has a open connection with a client.
+* `thread_id` - A number which uniquely identifies a single ClientThread.
+* `read_thread` - A thread that will run the recv_from_client() method to read data from the connected client asynchronously. 
+* `server` - A reference to the server that is currently running.
 
 ## BColors
 A simple class that defines console text formatting options as constants. It is used to format the servers logs.
