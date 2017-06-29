@@ -9,6 +9,11 @@ The server listens for new incoming connections and creates a new thread for eac
 A thread class that facilitates communication between a client and the server.
 
 ### Class Fields
+* `socket` 
+* `thread_id_iter`
+* `lock`
+* `threads`
+### Class Fields
 * `conn` - A socket that has a open connection with a client.
 * `thread_id` - A number which uniquely identifies a single ClientThread.
 * `read_thread` - A thread that will run the `recv_from_client()` method to read data from the connected client asynchronously. 
