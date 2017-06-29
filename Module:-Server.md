@@ -14,6 +14,12 @@ A thread class that facilitates communication between a client and the server.
 * `read_thread` - A thread that will run the recv_from_client() method to read data from the connected client asynchronously. 
 * `server` - A reference to the server that is currently running.
 
+### Class Methods
+* `run()`
+* `recv_from_client()`
+* `send_to_client(msg)`
+* `kill()`
+
 ## BColors
 A simple class that defines console text formatting options as constants. It is used to format the servers logs.
 
