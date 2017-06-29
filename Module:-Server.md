@@ -11,14 +11,14 @@ A thread class that facilitates communication between a client and the server.
 ### Class Fields
 * `conn` - A socket that has a open connection with a client.
 * `thread_id` - A number which uniquely identifies a single ClientThread.
-* `read_thread` - A thread that will run the recv_from_client() method to read data from the connected client asynchronously. 
+* `read_thread` - A thread that will run the `recv_from_client()` method to read data from the connected client asynchronously. 
 * `server` - A reference to the server that is currently running.
 
 ### Class Methods
-* `run()`
-* `recv_from_client()`
-* `send_to_client(msg)`
-* `kill()`
+* `run()` - The implementation of the run Thread 
+* `recv_from_client()` - Reads data sent by the client and pass it to the server's `process_message_from_client()`
+* `send_to_client(msg)` - Sends a message(msg) to the connected client
+* `kill()` - Closes the connection with the client.
 
 ## BColors
 A simple class that defines console text formatting options as constants. It is used to format the servers logs.
