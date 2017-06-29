@@ -10,10 +10,10 @@ A thread class that facilitates communication between a client and the server.
 
 ## BColors
 A simple class that defines console text formatting options as constants.
-* `HEADER` - 
+* `HEADER` - text is coloured pink
 * `OKBLUE` - text is coloured blue
 * `OKGREEN` - text is coloured blue
-* `WARNING` - 
+* `WARNING` - text is coloured yellow
 * `FAIL` - text is coloured red
 * `ENDC` - resets formatting to defaults
 * `BOLD` - text is bolded
