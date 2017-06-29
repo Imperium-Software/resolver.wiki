@@ -1,5 +1,3 @@
-This will be filled with documentation soon :P
-
 # Classes
 
 ## SATServer
@@ -47,3 +45,24 @@ A simple class that defines console text formatting options as constants. It is 
 * `ENDC` - resets formatting to defaults
 * `BOLD` - text is bolded
 * `UNDERLINE` - text is underlined
+
+# Tests
+
+So far this is the only test:
+`
+server_thread = SATServer("localhost", 55555)
+    server_thread.start()
+    sent = False
+    print(BColors.HEADER + "Hello")
+    while not sent:
+        if len(server_thread.threads) == 2 and not sent:
+            server_thread.push_to_all("Hello you two!")
+            server_thread.push_to_one(1, "Hello number 1")
+            server_thread.push_to_one(2, "Hello number 2")
+            sent = True
+            time.sleep(2)
+            server_thread.threads[1].kill()
+            time.sleep(2)
+            server_thread.push_to_all("Hello you two!")
+            server_thread.close()
+`
