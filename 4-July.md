@@ -6,7 +6,7 @@ We had our bi-weekly sprint meeting in which we discussed the accomplishments of
 
 - **Standard Choose** - Vignesh
 - **Standard Tabu** - Regan + Ernst
-- **RCVF** - Craig + Ernst
+- **RVCF** - Craig + Ernst
 - **Standard Tabu with Diversification** - Dewald + Regan
 
 ### Server and Interface
