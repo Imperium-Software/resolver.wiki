@@ -25,3 +25,6 @@ We will add to the documentation, focusing on the following sections
 - software interfaces
 - user interfaces
 
+### Testing Frameworks
+
+All members agreed to review testing frameworks and to decide on their preferred ones for the next sprint meeting.
