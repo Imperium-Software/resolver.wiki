@@ -27,4 +27,7 @@ We will add to the documentation, focusing on the following sections
 
 ### Testing Frameworks
 
-All members agreed to review testing frameworks and to decide on their preferred ones for the next sprint meeting.
+All members agreed to review testing frameworks and to decide on their preferred ones for the next sprint meeting. Some Python testing frameworks mentioned in the aegrotat exam are:
+ - Robot Framework
+ - RedwoodHQ
+Additionally the Galen framework might be plausible for testing UX
