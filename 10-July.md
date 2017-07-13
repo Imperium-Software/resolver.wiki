@@ -1,9 +1,10 @@
 Vignesh implemented:
 ---
 1)The standard-tabu-choose function
-    def standard_tabu_choose(self, assignment, best_assignment):
+    
 
         """
+        def standard_tabu_choose(self, assignment, best_assignment):
         Choose function for the tabu search. The best move (flips of value of an assignment) is chosen i.e.
         it is the best gain in flip and if it is not a tabu configuration.
         :param assignment: A particular individual (assignment of atoms).
