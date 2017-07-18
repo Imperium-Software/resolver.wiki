@@ -1,0 +1,1 @@
+We all met for our bi-weekly sprint meeting.
