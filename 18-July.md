@@ -12,7 +12,7 @@ Dewald proposed that we have a daily scrum stand-up, as described in literature 
 
 Our main goal for the next sprint is to get the project to a presentable state for the demo of Friday the 28th of July. We therefore have the following goals:
 
-- Add significantly to the SRS document, and to a new architectural document, focusing on informative diagrams.
+- Add significantly to the SRS document, and to a new architectural document, focusing on informative diagrams [UPDATE: 19 July]: and description of architecture and design patterns used .
 - Create a progress report that reflects on the teams technical and non-technical progress.
 - Add tests to the code as extensively as is reasonable, and perhaps set up automated testing through continuous integration services like [TravisCI](https://travis-ci.org) and [CircleCI](https://circleci.com/)
 - Prepare the code the documentation by adding descriptive docstrings to modules, classes and functions.
