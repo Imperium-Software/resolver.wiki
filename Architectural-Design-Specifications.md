@@ -6,6 +6,14 @@
 
 [Deployment/Package Digram complementing above discussion goes here]
 
+### Client-Server
+
+The fundamental architectural style of the relationship between our user-interface and the GA core is the client-server architecture. In this particular design, the interface is the client, and the core is the server. This has the following positive consequences:
+
+- Many interfaces may observe a single SAT solving instance.
+- The interface and solving can occur on separate physical machines.
+- There is almost no coupling between interface and main solving logic, and a hypothetical new interface need only conform to the DSL that we have formally specified over standard network protocols.
+
 ## 3. Other Diagrams
 
 [Class Diagrams] 
