@@ -18,7 +18,7 @@ individual.BIT_ARRAY # 1
 
 # Classes
 
-## individual
+## Individual
 
 This class creates an interface/abstraction to two underlying implementations.
 
@@ -47,7 +47,7 @@ ind.flip(3)
 Any call that is out of range will simply return `None`, and therefore appear
 to have no effect.
 
-## factory
+## Factory
 
 This is a wrapper class for creating arrays of individuals. The class has only
 one method:
