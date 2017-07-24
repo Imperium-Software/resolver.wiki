@@ -18,7 +18,7 @@ The fundamental architectural style of the relationship between our user-interfa
 
 ## 3. Other Diagrams
 
-[Class Diagrams] 
+![Class Diagram](http://i.imgur.com/y9ZFKUF.png)
 [Description of the Design Patterns among and within classes]
 
 [Sequence Diagram of GA Loop]
