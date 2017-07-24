@@ -26,3 +26,5 @@ We use Waffle, a scrum-board management service, to keep track of issues, featur
 
 
 ## Regan
+
+![Personality Regan](http://i.imgur.com/yF53mpc.png)
