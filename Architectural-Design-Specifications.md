@@ -36,3 +36,9 @@ The fundamental architectural style of the relationship between our user-interfa
 In our architectural design of the system, we have incorporated separation of concerns by splitting code in explicit modules, grouped by general function. Internal to the modules, our methods have been designed to be largely independent of another, and are often static, needing only the information that is passed as direct parameters. 
 
 ## 6. Technology Choices
+
+### Python Programming Language
+
+### Travis CI
+
+### Electron Framework
