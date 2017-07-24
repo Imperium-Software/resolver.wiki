@@ -2,9 +2,11 @@
 
 ## 1. Description of the Type of System and Subsystem(s)
 
+The core function, namely the Genetic Local Search Algorithm is part of a Transformational System. The user of the system is expected to specify/adjust various control parameters and the formula file as input for the the implementation of the Algorithm. This is followed a variety of time-intensive computations - a population of individuals representing possible assignments (candidate solutions) to the formula (problem), selection of parent individuals, application of crossover to produce offspring, tabu-search to improve the offspring and condition-based insertion of the offspring into the population. Many of the these procedures will be performed iteratively until the formula is satisfied or an upper-bound on the number of iterations is reached without a solution. During the processing, the user receives progress-based and statistically-based information from the system from the system, but the link is uni-directional (the user cannot communicate to the system during the processing). 
+
 ## 2. Description of the Architectural Design Pattern/Style(s)
 
-[Deployment/Package Digram complementing above discussion goes here]
+[Deployment/Package Diagram complementing above discussion goes here]
 
 ### Client-Server
 
