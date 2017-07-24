@@ -27,7 +27,7 @@ The fundamental architectural style of the relationship between our user-interfa
 
 ## 4. User Interface Design
 
-[Screen-Mocks with descriptions go here]
+![Screen Mock 2 Main 1](https://github.com/ErnstEksteen/COS301_GA-SATSolver/blob/interface-devel/Interface/Interface%20Development/Mocks/Screen_Mocks_2_Main_1.jpg)
 
 ## 5. Software Design Principles (Chapter 6 Textbook)
 
