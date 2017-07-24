@@ -41,13 +41,13 @@ In our architectural design of the system, we have incorporated separation of co
 
 ### Design for Change
 
-The system has been designed to facilitate and adapt to anticipated changes - researchers using this tool may be inclined to add their own custom cross-over operators. The system will allow the seamless integration of these sub-routines with no apparent effect to the structure and flow of pre-existing alogthims.
+The system has been designed to facilitate and adapt to anticipated changes - researchers using this tool may be inclined to add their own custom cross-over operators. The system will allow the seamless integration of these sub-routines with no apparent effect to the structure and flow of pre-existing algorithms.
 
 ## 6. Technology Choices
 
 ### Python Programming Language
 
-Python is. Python is praised for it's brevity, and ease of use.
+Python is a dynamic interpreted language that focuses on clean code and productivity. Python is praised for it's brevity and ease of use. Python is also competitively performant, and many of it's functions actually call pre-compiled C code and other C function bindings. We have decided to choose Python for the strengths mentioned before, and our natural appreciation of the programming language's affinity to work with data-science, artificial intelligence and scientific applications. 
 
 ### Travis CI
 
