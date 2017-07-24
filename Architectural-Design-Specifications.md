@@ -35,6 +35,10 @@ The fundamental architectural style of the relationship between our user-interfa
 
 In our architectural design of the system, we have incorporated separation of concerns by splitting code in explicit modules, grouped by general function. Internal to the modules, our methods have been designed to be largely independent of another, and are often static, needing only the information that is passed as direct parameters. 
 
+### Design for Change
+
+The system has been designed to facilitate and adapt to anticipated changes - researchers using this tool may be inclined to add their own custom cross-over operators. The system will allow the seamless integration of these sub-routines with no apparent effect to the structure and flow of pre-existing alogthims.
+
 ## 6. Technology Choices
 
 ### Python Programming Language
