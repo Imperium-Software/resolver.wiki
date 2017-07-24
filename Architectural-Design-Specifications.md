@@ -47,6 +47,12 @@ The system has been designed to facilitate and adapt to anticipated changes - re
 
 ### Python Programming Language
 
+Python is. Python is praised for it's brevity, and ease of use.
+
 ### Travis CI
 
+Travis CI is a continuous integration service that will allow us to automatically run our unit-tests when we push to our repository. This will also give us a current, self-updating list of the features that are confirmed working and those that are failing. This will be invaluable throughout the project. 
+
 ### Electron Framework
+
+The Electron Framework is an application development framework for producing desktop applications using web technologies (HTML, CSS, JavaScript). This means that application developers have the full expressive power of HTML and CSS for marking-up user interface, and the vast library of publicly available JavaScript libraries for adding application behaviour. Electron has the added benefit that it is cross-platform (Linux, Windows, macOS) by default, and requires minimal effort to port between platforms.
