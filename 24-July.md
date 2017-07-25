@@ -1,0 +1,1 @@
+Dewald and Craig had a pair programming session, specifically for getting the headless version working. We also separated the I/O and formula logic from the `GA` and moved it to `SATController`.
