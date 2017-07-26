@@ -43,6 +43,18 @@ In our architectural design of the system, we have incorporated separation of co
 
 The system has been designed to facilitate and adapt to anticipated changes - researchers using this tool may be inclined to add their own custom cross-over operators. The system will allow the seamless integration of these sub-routines with no apparent effect to the structure and flow of pre-existing algorithms.
 
+### Low Coupling
+
+The system design exhibits low coupling, particularly in the relationship between the interface and the core SAT functionality. The interface, by knowing only the simple shared DSL and making standard network calls, can take full advantage of the core features and receive all relevant information in return. Further, there is no specification on how this returning information is meant to be displayed. 
+
+This outcomes together mean that it is incredibly easy to write and modify a novel interface, which might offer a greatly different perspective than the interface currently in development. This low coupling also has the consequence that the interface and the running SAT instance can be geographically separated, and running on disparately powerful machines. This opens up opportunities for running the SAT instance on a more powerful, remote machine, and having an interface monitor and interact with it over simple network calls.
+
+### Simplicity
+
+We have taking great care to make the system as simple as possible. Our project specifications, although comprehensive, has been vague at times. In these cases, we have always chosen the most simple interpretation of our instructions, to avoid convoluting what is essentially a very simple mathematical problem.
+
+The architecture described in this paper is one that is minimally specific, while being precise enough to have well-defined partitioned responsibilities for modules and classes.
+
 ## 6. Technology Choices
 
 ### Python Programming Language
