@@ -34,9 +34,9 @@ Patterns that feature in this design include:
 
 Here are a few designs that we feel capture the essence of what we require from a user interface.
 
-![Screen Mock 2](https://github.com/ErnstEksteen/COS301_GA-SATSolver/blob/interface-devel/Interface/Interface%20Development/Mocks/Screen%20Mock%201.jpg)
+![Screen Mock 1](http://dearvolt.com/imperium/mocks/Screen%20Mock%201.jpg)
 
-![Screen Mock 2 Main 1](https://github.com/ErnstEksteen/COS301_GA-SATSolver/blob/interface-devel/Interface/Interface%20Development/Mocks/Screen_Mocks_2_Main_1.jpg)
+![Screen Mock 2](http://dearvolt.com/imperium/mocks/Screen_Mocks_2_Main_1.jpg)
 
 ## 5. Software Design Principles (Chapter 6 Textbook)
 
