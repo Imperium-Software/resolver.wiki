@@ -23,15 +23,13 @@
 
 ## Introduction
 
+## System Overview
+Resolver is a SAT Solving that is based on a Genetic Algorithm. The program is intended to be integrated into and replace the SAT solver currently being used by the Software Specifications and Formal Methods (SSFM) research group (SAT4J)
 
-## The Interface
-TODO: Include annotated screenshots here, labelling each element of each unique screen of the interface
+## Installation
+TODO: Once deployed.
 
-## SAT Solving
-### Using the Interface
-TODO: Explain the basics of submitting a SAT File
-QUESTION: Should we include an explanation of the DIMACS format over here or earlier?
-
+## System Configuration
 ### Setting up and connecting to a server
 TODO: Explain when this may be applicable and how to start the server (Possibly via SSH) and then how to connect to it via the user interface
 
@@ -39,10 +37,24 @@ TODO: Explain the command-line arguments here
 
 IDEA: Include a basic command-line interface for querying progress of a server, eg. `./gasat ping localhost 6969`
 
+## Getting Started
+TODO: setup instructions for potential 'Playground' feature.
+
+## SAT Solving (Using the system)
+
+### The Interface
+TODO: Include annotated screenshots here, labelling each element of each unique screen of the interface
+
+### Using the Interface
+TODO: Explain the basics of submitting a SAT File
+QUESTION: Should we include an explanation of the DIMACS format over here or earlier?
+
 ### Using GASAT in an existing application
 TODO: Walk a developer through the basics of plugging in the GASAT Python module in their code and how to use it. We should not go too in depth and should refer them to the API reference
 
-## Frequently Asked Questions
+## Troubleshooting
+
+### Frequently Asked Questions
 
 **Why does my SAT problem take so long?**
 
