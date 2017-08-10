@@ -17,6 +17,7 @@ The fundamental architectural style of the relationship between our user-interfa
 - There is almost no coupling between interface and main solving logic, and a hypothetical new interface need only conform to the DSL that we have formally specified over standard network protocols.
 
 Sequence diagram that show how the server handles a message sent by a client:
+
 ![Sequence Diagram](http://i.imgur.com/a9JGk4O.png)
 
 ## 3. Other Diagrams
