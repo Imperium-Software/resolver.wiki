@@ -77,10 +77,12 @@ The system must be cater to the needs of both researchers and beginners by provi
 ### Portability
 The software should function uniformly across multiple architectures and operating systems.
 
-### Correctness - The SAT Solver must fulfill the internal mathematical consistency properties
+### Correctness
+The SAT Solver must fulfill the internal mathematical consistency properties
 by application of the SOFL method for design.
 
-### Reliability - The functioning of the SAT solver should not deteriorate as the input formula
+### Reliability
+The functioning of the SAT solver should not deteriorate as the input formula
 becomes more complex.
 
 ## 7. Technology Choices
