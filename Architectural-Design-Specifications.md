@@ -59,7 +59,31 @@ We have taking great care to make the system as simple as possible. Our project 
 
 The architecture described in this paper is one that is minimally specific, while being precise enough to have well-defined partitioned responsibilities for modules and classes.
 
-## 6. Technology Choices
+
+## 6. Non-Functional Requirements
+
+### Availability
+The server which hosts the logic of the Genetic Algorithm must be available to connect locally, in addition to being operational on a cluster, to cover the case where a user is unable to connect to the cluster. 
+
+### Modifiability
+The system must allow for structural changes in the code, particularly by means of implementing design patterns for easy modification to the GASAT algorithm without having to re-design the system.
+
+### Extensibilty
+New features and upgrades like the introduction of new custom cross-over operators must easily be added in the future.
+
+### Usability
+The system must be cater to the needs of both researchers and beginners by providing easy learnability and satisfaction in the user interface.
+
+### Portability
+The software should function uniformly across multiple architectures and operating systems.
+
+### Correctness - The SAT Solver must fulfill the internal mathematical consistency properties
+by application of the SOFL method for design.
+
+### Reliability - The functioning of the SAT solver should not deteriorate as the input formula
+becomes more complex.
+
+## 7. Technology Choices
 
 ### Python Programming Language
 
