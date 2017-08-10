@@ -23,7 +23,7 @@
 
 ## Introduction
 
-## System Overview
+### System Overview
 Resolver is a SAT Solving that is based on a Genetic Algorithm. The program is intended to be integrated into and replace the SAT solver currently being used by the Software Specifications and Formal Methods (SSFM) research group (SAT4J)
 
 ## Installation
