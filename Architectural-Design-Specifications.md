@@ -27,12 +27,7 @@ Sequence diagram that show how the server handles a message sent by a client:
 Patterns that feature in this design include:
 
 - **Interpreter** - *RequestHandler* implements a decoder for small DSL.
-- **Bridge** -
 - **Factory** - The class *Factory* is a Factory for the class Individual
-
-[Sequence Diagram of GA Loop]
-
-[Other Diagrams]
 
 ## 4. User Interface Design
 
@@ -68,7 +63,7 @@ The architecture described in this paper is one that is minimally specific, whil
 
 ### Python Programming Language
 
-Python is a dynamic interpreted language that focuses on clean code and productivity. Python is praised for it's brevity and ease of use. Python is also competitively performant, and many of it's functions actually call pre-compiled C code and other C function bindings. We have decided to choose Python for the strengths mentioned before, and our natural appreciation of the programming language's affinity to work with data-science, artificial intelligence and scientific applications. 
+Python is a dynamic interpreted language that focuses on clean code and productivity. Python is praised for it's brevity and ease of use. Python is also competitively perform-ant, and many of it's functions actually call pre-compiled C code and other C function bindings. We have decided to choose Python for the strengths mentioned before, and our natural appreciation of the programming language's affinity to work with data-science, artificial intelligence and scientific applications. 
 
 ### Travis CI
 
@@ -76,4 +71,4 @@ Travis CI is a continuous integration service that will allow us to automaticall
 
 ### Electron Framework
 
-The Electron Framework is an application development framework for producing desktop applications using web technologies (HTML, CSS, JavaScript). This means that application developers have the full expressive power of HTML and CSS for marking-up user interface, and the vast library of publicly available JavaScript libraries for adding application behaviour. Electron has the added benefit that it is cross-platform (Linux, Windows, macOS) by default, and requires minimal effort to port between platforms.
+The Electron Framework is an application development framework for producing desktop applications using web technologies (HTML, CSS, JavaScript). This means that application developers have the full expressive power of HTML and CSS for marking-up user interface, and the vast library of publicly available JavaScript libraries for adding application behavior. Electron has the added benefit that it is cross-platform (Linux, Windows, macOS) by default, and requires minimal effort to port between platforms.
