@@ -6,7 +6,7 @@ The core function, namely the Genetic Local Search Algorithm is part of a Transf
 
 ## 2. Description of the Architectural Design Pattern/Style(s)
 
-![Deployment/Package Diagram](http://imgur.com/a/EqfcO)
+![Deployment/Package Diagram](http://i.imgur.com/a/EqfcO)
 
 ### Client-Server
 
