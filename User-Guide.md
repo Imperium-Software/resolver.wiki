@@ -1,7 +1,15 @@
-This serves as a working copy of the user guide.
+# Implementation of a Genetic Local Search Algorithm for the Satisfiability (GASAT) Problem
 
-TODO List:
-- Add a section for definitions?
+## Software Developers
+- Dewald de Jager
+- Craig van Heerden
+- Regan Koopmans
+- Vignesh Iyer
+- Ernst Eksteen
+
+## Project Owners
+- Prof. Stefan Gruner
+- Dr Nils Timm
 
 # Table of Contents
 
