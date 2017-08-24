@@ -28,12 +28,12 @@
 ### System Overview
 Resolver is a software application that will determine whether a given input boolean formula is satisfiable. Satisfiability implies finding an assignment of boolean ('true' or 'false') values to the variables of the formula, that will result in the formula evaluating to 'true'. The purpose of the program is for it to be integrated into the tool-chain of the Software Specifications and Formal Methods (SSFM) Research Group and thereby replacing the SAT solver currently being used (SAT4J). The applications of the software include the solving of complex problems in classical planning, automatic theorem proving and hardware and software verification.
 
-## Installation
-TODO: Once deployed.
-
 ## System Configuration
 ### Setting up and connecting to a server
 TODO: Explain when this may be applicable and how to start the server (Possibly via SSH) and then how to connect to it via the user interface
+
+## Installation
+TODO: Once deployed.
 
 TODO: Explain the command-line arguments here
 
@@ -59,5 +59,3 @@ TODO: Walk a developer through the basics of plugging in the GASAT Python module
 ### Frequently Asked Questions
 
 **Why does my SAT problem take so long?**
-
-It's an NP-complete problem - Deal with it. (Just kidding - We will brainstorm these together)
