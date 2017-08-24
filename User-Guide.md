@@ -26,7 +26,7 @@
 ## Introduction
 
 ### System Overview
-Resolver is a SAT Solving that is based on a Genetic Algorithm. The program is intended to be integrated into and replace the SAT solver currently being used by the Software Specifications and Formal Methods (SSFM) research group (SAT4J)
+Resolver is a software application that will determine whether a given input boolean formula is satisfiable. Satisfiability implies finding an assignment of boolean ('true' or 'false') values to the variables of the formula, that will result in the formula evaluating to 'true'. The purpose of the program is for it to be integrated into the tool-chain of the Software Specifications and Formal Methods (SSFM) Research Group and thereby replacing the SAT solver currently being used (SAT4J). The applications of the software include the solving of complex problems in classical planning, automatic theorem proving and hardware and software verification.
 
 ## Installation
 TODO: Once deployed.
