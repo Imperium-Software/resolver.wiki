@@ -102,7 +102,7 @@ The Advanced Settings dialog is shown above. The parameters that can be specifie
 ### About the Parameters
 The genetic algorithm contains many parameters and it may be difficult to decide on values for these. Below, the parameters are described and the default values (If any) are listed:
 
-| Argument Name       | Description           | Default  |
+| Parameter Name       | Description           | Default  |
 | ------------------- |-------------| -----:|
 | Formula             | A list of tuples where the tuples represent clauses and the elements of the tuples, integers, represent variables |  |
 | Number of Clauses   | The number of clauses in the formula |  |
