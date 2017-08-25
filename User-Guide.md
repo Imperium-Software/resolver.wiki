@@ -16,12 +16,21 @@
 # Table of Contents
 
 - Introduction
-- The Interface
+  - System Overview
+- System Configuration
+  - Required Dependencies
+  - Optional Dependencies
+- Installation
+- Getting Started
+  - Preparing the Input
 - SAT Solving
-  - Using the interface
-  - Setting up and connecting to a server
-  - Using GASAT in an existing application
-- Frequently Asked Questions
+  - Using the Interface
+  - About the Parameters
+  - Running Resolver from the Command-Line
+  - Setting Up and Connecting to a Server
+  - Using Resolver in an Existing Application
+- Troubleshooting
+  - Frequently Asked Questions
 
 ## Introduction
 
@@ -29,9 +38,6 @@
 Resolver is a software application that will determine whether a given input boolean formula is satisfiable. Satisfiability implies finding an assignment of boolean ('true' or 'false') values to the variables of the formula, that will result in the formula evaluating to 'true'. The purpose of the program is for it to be integrated into the tool-chain of the Software Specifications and Formal Methods (SSFM) Research Group and thereby replacing the SAT solver currently being used (SAT4J). The applications of the software include the solving of complex problems in classical planning, automatic theorem proving and hardware and software verification.
 
 ## System Configuration
-### Setting up and connecting to a server
-TODO: Explain when this may be applicable and how to start the server (Possibly via SSH) and then how to connect to it via the user interface
-
 Resolver can run on almost any operating system but has a few dependencies that are necessary for all the functionality to be available. These are listed below along with information on how to install them and verify that they are present:
 
 #### Required Dependencies
@@ -56,10 +62,6 @@ Resolver does not need to be explicitly installed but is portable and can be run
 
 *NOTE: You must be in the root directory of the project*
 
-TODO: Explain the command-line arguments here
-
-IDEA: Include a basic command-line interface for querying progress of a server, eg. `./gasat ping localhost 6969`
-
 ## Getting Started
 
 Once you have installed all the dependencies and have launched Resolver, you will be presented with the below interface. This is the main screen of Resolver and is probably where you will be spending the most of your time. We give a quick overview of the different components of the interface to get you started and defer an in-depth discussion for the SAT Solving section of this guide.
@@ -82,16 +84,79 @@ Resolver currently only accepts input in DIMACS format. The good news is:
 - There are many [nice explanations of DIMACS](http://people.sc.fsu.edu/~jburkardt/data/cnf/cnf.html) available online
 - Conversion from non-standard forms to CNF is done by a few scientific tools
 
-## SAT Solving (Using the system)
-
-### The Interface
-TODO: Include annotated screenshots here, labelling each element of each unique screen of the interface
+## SAT Solving (Using the System)
 
 ### Using the Interface
-TODO: Explain the basics of submitting a SAT File
-QUESTION: Should we include an explanation of the DIMACS format over here or earlier?
 
-### Using GASAT in an existing application
+![Setup Section of Resolver](images/setup.png "Setup Section")
+The above image shows the setup section of the interface. Each of the labeled components are described below:
+  1. Once this accordion is opened, the input formula can be specified in two ways: Either from a file or by pasting from your clipboard
+  2. This section contains the inputs for some of the hyper-parameters. These are discussed in more detail later
+  3. This button opens a dialog with more hyper-parameters aimed at advanced users. Usually the default values will suffice
+  4. The moment of truth: Once this button is clicked, the solving starts
+
+![Advanced Settings Section of Resolver](images/advanced-settings.png "Advanced Settings")
+
+The Advanced Settings dialog is shown above. The parameters that can be specified here and in the standard Setup section are described in more details in the section About the Parameters.
+
+### About the Parameters
+The genetic algorithm contains many parameters and it may be difficult to decide on values for these. Below, the parameters are described and the default values (If any) are listed:
+
+| Argument Name       | Description           | Default  |
+| ------------------- |-------------| -----:|
+| Formula             | A list of tuples where the tuples represent clauses and the elements of the tuples, integers, represent variables |  |
+| Number of Clauses   | The number of clauses in the formula |  |
+| Number of Variables | The number of variables in the formula |  |
+| Maximum Generations     | The maximum number of generations that the genetic algorithm should run | 1000 |
+| Population Size     | The amount of individuals/genomes to be used throughout the algorithm | 100 |
+| Sub-Population Size | The number of elite individuals to be selected as candidates for producing offspring | 15 |
+| Crossover Operator  | The crossover operator to be used. Needs to be 0 for corrective clause, 1 for corrective clause with truth maintenance and 2 for Fluerent & Ferland | 0 |
+| Tabu List Length    | The length of the tabu list for avoiding the flipping of a bit back and forth |  |
+| Maximum Flips            | The maximum number of flips to be made during tabu search | 10000 |
+| RVCF?          | A boolean specifying whether the refinement of variable choice to flip (RVCF) is used in the tabu search | False |
+| Diversification?  | Specifies whether the tabu search should be enhanced with diversification | False |
+| Max False           | Only used if is_diversification is True. The number of times a clause can appear false before being forced to be true |  |
+| Recursion Count                 | Only used if is_diversification is True. Maximum number of times false clauses can recursively be forced to true |  |
+| Flip Constraint                   | Only used if is_diversification is True. The number of iterations a variable can't be flipped after having been flipped |  |
+| Bitstring Implementation              | The underlying representation to be used for the bit strings. Must be either None, 0 (For [BitVector](https://pypi.python.org/pypi/BitVector/3.4.7)) or 1 (For [bitarray](https://pypi.python.org/pypi/bitarray)) | None |
+
+### Running Resolver from the Command-Line
+
+There is a one-to-one correspondance between the parameters of the genetic algorithm and the command-line arguments. To run Resolver from the command-line, execute:
+
+`python SATSolver/SATController.py <args>`
+
+Where *\<args\>* is any of the following flags (Usually followed by a value):
+
+| Command-Line Argument       | GA Parameter |
+| ------------------- |-------------|
+| --file \<filename\>            | Formula |
+| --max-generations \<x\>     | Maximum Generations |
+| --population-size \<x\>    | Population Size |
+| --sub-population-size \<x\> | Sub-Population Size |
+| --crossover-operator \<x\>  | Crossover Operator |
+| --tabu-list-length \<x\>    | Tabu List Length |
+| --max-flip \<x\>           | Maximum Flips |
+| --rvcf             | RVCF?  |
+| --diversification  | Diversification? |
+| --max-false \<x\>          | Max False |
+| --rec \<x\>                | Recursion Count |
+| -k \<x\>                 | Flip Constraint |
+| --method \<x\>             | Bitstring Implementation |
+
+
+### Setting Up and Connecting to a Server
+In certain contexts, it may be suitable to set up the solver on a server so that it can be managed remotely. This may be the case if you are working on extremely large problems or if you have a high-performance computer you do not have physical access to. The process of starting the server is much like running Resolver from the command-line, but requires an additional command-line arguments, `--port`, which specifies which port the server should listen on.
+
+To connect to the server, start the user interface on your computer, and navigate to **Settings** as below:
+
+![Navigation Menu of Resolver](images/navigation.png "Navigation Menu")
+
+In this Settings menu, you can then specify the IP address and port number of the server where you had run the Resolver server daemon:
+
+![Settings Page of Resolver](images/settings.png "Settings Page")
+
+### Using Resolver in an Existing Application
 An easy-to-use application programmers interface is exposed by Resolver. This is tailored for the use case where a developer wishes to use a SAT solver within his/her own Python project.
 The first step is to install the Resolver Python package. This can currently only be done by downloading the latest release and then executing the command `python setup.py install` in the root directory of the project.
 
@@ -105,23 +170,23 @@ At the heart of the solver is the genetic algorithm (GA). An instance of this ca
 
 Where the `...` is replaced by arguments. These arguments can be specified in the order below or by using named arguments in any order. Arguments with a default value do not have to be specified.
 
-| Argument Name       | Description           | Default  |
-| ------------------- |-------------| -----:|
-| formula             | A list of tuples where the tuples represent clauses and the elements of the tuples, integers, represent variables |  |
-| number_of_clauses   | The number of clauses in the formula |  |
-| number_of_variables | The number of variables in the formula |  |
-| max_generations     | The maximum number of generations that the genetic algorithm should run | 1000 |
-| population_size     | The amount of individuals/genomes to be used throughout the algorithm | 100 |
-| sub_population_size | The number of elite individuals to be selected as candidates for producing offspring | 15 |
-| crossover_operator  | The crossover operator to be used. Needs to be 0 for corrective clause, 1 for corrective clause with truth maintenance and 2 for Fluerent & Ferland | 0 |
-| tabu_list_length    | The length of the tabu list for avoiding the flipping of a bit back and forth |  |
-| max_flip            | The maximum number of flips to be made during tabu search | 10000 |
-| is_rvcf             | A boolean specifying whether the refinement of variable choice to flip (RVCF) is used in the tabu search | False |
-| is_diversification  | Specifies whether the tabu search should be enhanced with diversification | False |
-| max_false           | Only used if is_diversification is True. The number of times a clause can appear false before being forced to be true |  |
-| rec                 | Only used if is_diversification is True. Maximum number of times false clauses can recursively be forced to true |  |
-| k                   | Only used if is_diversification is True. The number of iterations a variable can't be flipped after having been flipped |  |
-| method              | The underlying representation to be used for the bit strings. Must be either None, 0 (For [BitVector](https://pypi.python.org/pypi/BitVector/3.4.7)) or 1 (For [bitarray](https://pypi.python.org/pypi/bitarray)) | None |
+| Argument Name       | GA Parameter |
+| ------------------- |-------------|
+| formula             | Formula |
+| number_of_clauses   | Number of Clauses |
+| number_of_variables | Number of Variables |
+| max_generations     | Maximum Generations |
+| population_size     | Population Size |
+| sub_population_size | Sub-Population Size |
+| crossover_operator  | Crossover Operator |
+| tabu_list_length    | Tabu List Length |
+| max_flip            | Maximum Flips |
+| is_rvcf             | RVCF?  |
+| is_diversification  | Diversification? |
+| max_false           | Max False |
+| rec                 | Recursion Count |
+| k                   | Flip Constraint |
+| method              | Bitstring Implementation |
 
 Finally, the solving can be initiated by calling `solver.gasat()`. This should be run on a separate thread. Once complete, either a satisfying assignment will be returned or the best partial assignment if no solution was found.
 
