@@ -61,7 +61,26 @@ TODO: Explain the command-line arguments here
 IDEA: Include a basic command-line interface for querying progress of a server, eg. `./gasat ping localhost 6969`
 
 ## Getting Started
-TODO: setup instructions for potential 'Playground' feature.
+
+Once you have installed all the dependencies and have launched Resolver, you will be presented with the below interface. This is the main screen of Resolver and is probably where you will be spending the most of your time. We give a quick overview of the different components of the interface to get you started and defer an in-depth discussion for the SAT Solving section of this guide.
+
+![Main Screen of Resolver](images/dashboard.png "Main Screen")
+
+  1. This is the menu button and opens a navigation bar, allowing you to navigate between different parts of the application
+  2. This is an accordion that opens up once clicked on. In this tab you can specify many options and start the SAT solving
+  3. A command line preview is shown here - This has verbose output and helps you keep track of progress in great detail
+  4. If anything happens to go wrong, you will be able to examine all errors here
+  5. This is a graph representing the progress of the solving
+  6. The amount of time that the solver has been running. This section will not show if you haven't started solving yet
+  7. A score of the best solution found so far. How this is calculated is dicussed later on but the lower it is, the better
+  8. The number of generations that has elapsed. This will show you how long there still is to go (In the worst case)
+
+### Preparing the input
+Resolver currently only accepts input in DIMACS format. The good news is:
+
+- Any propositional boolean formula can be written in conjunctive normal form (CNF), and therefore in the DIMACS format
+- There are many [nice explanations of DIMACS](http://people.sc.fsu.edu/~jburkardt/data/cnf/cnf.html) available online
+- Conversion from non-standard forms to CNF is done by a few scientific tools
 
 ## SAT Solving (Using the system)
 
@@ -73,10 +92,40 @@ TODO: Explain the basics of submitting a SAT File
 QUESTION: Should we include an explanation of the DIMACS format over here or earlier?
 
 ### Using GASAT in an existing application
-TODO: Walk a developer through the basics of plugging in the GASAT Python module in their code and how to use it. We should not go too in depth and should refer them to the API reference
+An easy-to-use application programmers interface is exposed by Resolver. This is tailored for the use case where a developer wishes to use a SAT solver within his/her own Python project.
+The first step is to install the Resolver Python package. This can currently only be done by downloading the latest release and then executing the command `python setup.py install` in the root directory of the project.
 
-An easy to use application programmers interface is exposed by Resolver. This is tailored for the use case where a developer wishes to use a SAT solver within his/her own Python project.
-The first step is to install 
+Once installed, the package can be imported for use in existing source files using:
+
+`import Resolver`
+
+At the heart of the solver is the genetic algorithm (GA). An instance of this can be made using:
+
+`solver = Resolver.GA(...)`
+
+Where the `...` is replaced by arguments. These arguments can be specified in the order below or by using named arguments in any order. Arguments with a default value do not have to be specified.
+
+| Argument Name       | Description           | Default  |
+| ------------------- |-------------| -----:|
+| formula             | A list of tuples where the tuples represent clauses and the elements of the tuples, integers, represent variables |  |
+| number_of_clauses   | The number of clauses in the formula |  |
+| number_of_variables | The number of variables in the formula |  |
+| max_generations     | The maximum number of generations that the genetic algorithm should run | 1000 |
+| population_size     | The amount of individuals/genomes to be used throughout the algorithm | 100 |
+| sub_population_size | The number of elite individuals to be selected as candidates for producing offspring | 15 |
+| crossover_operator  | The crossover operator to be used. Needs to be 0 for corrective clause, 1 for corrective clause with truth maintenance and 2 for Fluerent & Ferland | 0 |
+| tabu_list_length    | The length of the tabu list for avoiding the flipping of a bit back and forth |  |
+| max_flip            | The maximum number of flips to be made during tabu search | 10000 |
+| is_rvcf             | A boolean specifying whether the refinement of variable choice to flip (RVCF) is used in the tabu search | False |
+| is_diversification  | Specifies whether the tabu search should be enhanced with diversification | False |
+| max_false           | Only used if is_diversification is True. The number of times a clause can appear false before being forced to be true |  |
+| rec                 | Only used if is_diversification is True. Maximum number of times false clauses can recursively be forced to true |  |
+| k                   | Only used if is_diversification is True. The number of iterations a variable can't be flipped after having been flipped |  |
+| method              | The underlying representation to be used for the bit strings. Must be either None, 0 (For [BitVector](https://pypi.python.org/pypi/BitVector/3.4.7)) or 1 (For [bitarray](https://pypi.python.org/pypi/bitarray)) | None |
+
+Finally, the solving can be initiated by calling `solver.gasat()`. This should be run on a separate thread. Once complete, either a satisfying assignment will be returned or the best partial assignment if no solution was found.
+
+For more information on using the Resolver API, the [API Reference](#) should be consulted.
 
 ## Troubleshooting
 
