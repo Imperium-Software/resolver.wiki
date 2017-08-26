@@ -1,0 +1,1 @@
+We had our third and final closed-door demo for the lecturers. This demo was largely software/product based, and the lecturers seemed happy with our progress.
