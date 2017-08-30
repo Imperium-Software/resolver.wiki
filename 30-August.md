@@ -14,3 +14,4 @@ We met for our scheduled sprint meeting
 - Somehow make it faster?
 - Testing
 - SOFL - get started.
+- Visualization - circular heat-map
