@@ -15,3 +15,7 @@ We met for our scheduled sprint meeting
 - Testing
 - SOFL - get started.
 - Visualization - circular heat-map
+- Control buttons:
+    - stop
+    - pause
+    - restart
