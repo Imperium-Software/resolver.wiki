@@ -20,3 +20,4 @@ This is where meeting minutes and important developments in meetings are recorde
 * [[15 Aug]]
 * [[24 August]]
 * [[26 August]]
+* [[30 August]]
