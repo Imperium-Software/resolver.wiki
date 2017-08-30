@@ -19,3 +19,5 @@ We met for our scheduled sprint meeting
     - stop
     - pause
     - restart
+- Server should not terminate socket connections upon completion.
+- determine good defaults for parameters.
