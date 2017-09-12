@@ -22,7 +22,8 @@ We expressed the following goals for the next sprint:
 - The server should emit the *clauses* of the best individual and newest child, rather than their bitstrings, such that the visualisation can more accurately capture the distance from a solution.
 - Remove the choice of underlying implementation, which encapsulates a sub-goal:
     - decide on the implementation to use.
-- Perform more code reviews, which 
+- Perform more code reviews, which requires:
+    - Compiling prioritised lists of review-able code
 - Start compiling a list of items to go into Playground.
 - Clean-up the interface.
 - Add the server command `POLL`.
