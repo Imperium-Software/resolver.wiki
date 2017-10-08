@@ -11,4 +11,8 @@
 
 - SOFL
 
+# Important Talking Points
+
+- the road to Beta Ursae.
+
 # Goals for Next Sprint
