@@ -7,7 +7,7 @@
 ## Meeting Minutes
 
 - Problem in weight.
-    - need to take actualt truth value.
+    - need to take actual truth value.
 - Ernst raised memory issue.
     - check garbage collection.
 
