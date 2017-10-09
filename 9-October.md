@@ -38,3 +38,4 @@
 - Perhaps design a flyer/posted using graphics made for the animations
 - Finish SOFL
 - Meet with Prof Gruner and Nils
+- need to fix `__init__.py`
