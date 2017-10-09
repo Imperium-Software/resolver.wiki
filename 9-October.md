@@ -13,6 +13,6 @@
 
 # Important Talking Points
 
-- the road to Beta Ursae.
+- the road to Beta Ursae (new release this evening?).
 
 # Goals for Next Sprint
