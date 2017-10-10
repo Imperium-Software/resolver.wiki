@@ -4,7 +4,11 @@ Below is a breakdown of the critical design patterns implemented in our project
 
 ## Creator
 
+RequestHandler is a Creator. RequestHandler initiates the construction of the GA instance using information obtained through the server.  
+
 ## Controller
+
+
 
 # Gang of Four Patterns
 
