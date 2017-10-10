@@ -24,3 +24,4 @@ This is where meeting minutes and important developments in meetings are recorde
 * [[12 September]]
 * [[27 September]]
 * [[9 October]]
+* [[23 October]]
