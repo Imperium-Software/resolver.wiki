@@ -10,6 +10,12 @@ Below is a breakdown of the critical design patterns implemented in our project
 
 ## Observer
 
+SATController is an Observable class
+
 ## Factory
 
+Individual offers a helper class, Factory, for the creation of populations of Individuals. 
+
 ## Singleton
+
+SATController is a Singleton. This ensures that all modules (in particular GA and SATServer) in the running program have reference to the same SATController instance.
