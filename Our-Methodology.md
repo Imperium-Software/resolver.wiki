@@ -7,21 +7,3 @@ We follow an Agile method as our over-arching team management system. We have a 
 We use Waffle, a scrum-board management service, to keep track of issues, features and goals, and to automatically generate a burndown chart to monitor progress. 
 
 <burndown-chart>
-
-# Team Personality Tests
-
-## Dewald
-
-
-## Craig
-
-
-## Vignesh
-
-
-## Ernst
-
-
-## Regan
-
-![Personality Regan](http://i.imgur.com/yF53mpc.png)
