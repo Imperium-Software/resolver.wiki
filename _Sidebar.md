@@ -2,5 +2,6 @@
 * [[Modules]]
 * [[Server DSL]]
 * [[User Guide]]
+* [[Design Patterns]]
 * [[Our Methodology]]
 * [[Architectural Design Specifications]]
