@@ -20,5 +20,17 @@ An example SOLVE command might look as follows:
 
 ## Parameters
 
-| Parameter | Purpose | Mandatory |
-|-----------|---------|-----------|
+|     Parameter          | Purpose | Mandatory |
+|------------------------|---------|-----------|
+| raw_input       |  The DIMACS problem source. | yes |
+| tabu_list_length|  The length of the tabu list. | yes |
+| max_false       |  The number of times a clause must appear "false" to be deemed as a "stumble clause".  | yes |
+| rec             |  The recursion of corrective clause. | yes |
+| k               |  | yes |
+| population_size | The size of the population of individuals. | no |
+| sub_population_size | The size of sub-pool of the population that is used during cross-over.| no |
+| crossover_operator | The operator algorithm to be used. | no |
+| max_flip | The number of times an atom is prevented from flipping in Truth Maintenence. | no |
+| max_generations | The maximum number of generations for this solve. | no |
+| is_rvcf | Whether the rvcf mechanism is used.  | no |
+| is_diversification | Whether the diversification mechanism is used. | no |
