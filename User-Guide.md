@@ -1,7 +1,3 @@
-# Project Name: Resolver
-# Team Name: Imperium
-# Description: Implementation of a Genetic Local Search Algorithm for the Satisfiability (GASAT) Problem
-
 ## Software Developers
 - Dewald de Jager
 - Craig van Heerden
