@@ -25,8 +25,8 @@ An example SOLVE command might look as follows:
 | raw_input       |  The DIMACS problem source. | yes |
 | tabu_list_length|  The length of the tabu list. | yes |
 | max_false       |  The number of times a clause must appear "false" to be deemed as a "stumble clause".  | yes |
-| rec             |  The recursion of corrective clause. | yes |
-| k               |  | yes |
+| rec             |  The recursion count of corrective clause. | yes |
+| k               | How many iterations an atom in a stumble-clause is prevented from flipping. | yes |
 | population_size | The size of the population of individuals. | no |
 | sub_population_size | The size of sub-pool of the population that is used during cross-over.| no |
 | crossover_operator | The operator algorithm to be used. | no |
