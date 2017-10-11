@@ -111,13 +111,13 @@ The genetic algorithm contains many parameters and it may be difficult to decide
 | Population Size     | The amount of individuals/genomes to be used throughout the algorithm | 100 |
 | Sub-Population Size | The number of elite individuals to be selected as candidates for producing offspring | 15 |
 | Crossover Operator  | The crossover operator to be used. Needs to be 0 for corrective clause, 1 for corrective clause with truth maintenance and 2 for Fluerent & Ferland | 0 |
-| Tabu List Length    | The length of the tabu list for avoiding the flipping of a bit back and forth |  |
+| Tabu List Length    | The length of the tabu list for avoiding the flipping of a bit back and forth | 10% of the number of variables |
 | Maximum Flips            | The maximum number of flips to be made during tabu search | 10000 |
 | RVCF?          | A boolean specifying whether the refinement of variable choice to flip (RVCF) is used in the tabu search | False |
 | Diversification?  | Specifies whether the tabu search should be enhanced with diversification | False |
-| Max False           | Only used if is_diversification is True. The number of times a clause can appear false before being forced to be true |  |
-| Recursion Count                 | Only used if is_diversification is True. Maximum number of times false clauses can recursively be forced to true |  |
-| Flip Constraint                   | Only used if is_diversification is True. The number of iterations a variable can't be flipped after having been flipped |  |
+| Max False           | Only used if is_diversification is True. The number of times a clause can appear false before being forced to be true | 5 |
+| Recursion Count                 | Only used if is_diversification is True. Maximum number of times false clauses can recursively be forced to true | 10 |
+| Flip Constraint                   | Only used if is_diversification is True. The number of iterations a variable can't be flipped after having been flipped | 10% of the number of variables |
 | Bitstring Implementation              | The underlying representation to be used for the bit strings. Must be either None, 0 (For [BitVector](https://pypi.python.org/pypi/BitVector/3.4.7)) or 1 (For [bitarray](https://pypi.python.org/pypi/bitarray)) | None |
 
 ### Running Resolver from the Command-Line
