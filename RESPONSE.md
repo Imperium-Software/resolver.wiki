@@ -1,6 +1,6 @@
 RESPONSE is a command that is issued by the server to listening clients containing progress information. This command will be issued periodically by the server to a client to notify them of the state of the solving process. Alternatively a client can make a [[POLL]] request to the server to ask for an immediate progress report.
 
-A RESPONSE always contains one of two objects, either a PROGRESS or FINISHED object. That is, a RESPONSE has one of two forms:
+A RESPONSE always contains one of three parameters, a PROGRESS or FINISHED object, or an ERROR string. That is, a RESPONSE has one of three forms:
 
 ```
 {
@@ -19,6 +19,14 @@ A RESPONSE always contains one of two objects, either a PROGRESS or FINISHED obj
       "FINISHED" : {
           ...
       }
+   }
+}
+#
+```
+```
+{
+   "RESPONSE" : {
+      "ERROR" : { "An error has occurred" }
    }
 }
 #
