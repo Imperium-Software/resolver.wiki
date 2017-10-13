@@ -2,7 +2,7 @@
 
 ## 1. Description of the Type of System and Subsystem(s)
 
-The core function, namely the Genetic Local Search Algorithm is part of a Transformational System. The user of the system is expected to specify/adjust various control parameters and the formula file as input for the the implementation of the Algorithm. This is followed a variety of time-intensive computations - a population of individuals representing possible assignments (candidate solutions) to the formula (problem), selection of parent individuals, application of crossover to produce offspring, tabu-search to improve the offspring and condition-based insertion of the offspring into the population. Many of the these procedures will be performed iteratively until the formula is satisfied or an upper-bound on the number of iterations is reached without a solution. During the processing, the user receives progress-based and statistically-based information from the system from the system, but the link is uni-directional (the user cannot communicate to the system during the processing). 
+The core function, namely the Genetic Local Search Algorithm is part of a Transformational System. The user of the system is expected to specify/adjust various control parameters and the formula file as input for the the implementation of the Algorithm. This is followed a variety of time-intensive computations - a population of individuals representing possible assignments (candidate solutions) to the formula (problem), selection of parent individuals, application of crossover to produce offspring, tabu-search to improve the offspring and condition-based insertion of the offspring into the population. Many of the these procedures will be performed iteratively until the formula is satisfied or an upper-bound on the number of iterations is reached without a solution. During the processing, the user receives progress-based and statistically-based information from the system, but the link is uni-directional (the user cannot communicate to the system during the processing). 
 
 ## 2. Description of the Architectural Design Pattern/Style(s)
 
@@ -31,8 +31,6 @@ Patterns that feature in this design include:
 
 ## 4. User Interface Design
 
-Here are a few designs that we feel capture the essence of what we require from a user interface.
-
 ![Main Screen of Resolver](images/dashboard.png "Main Screen")
 
 ![Setup Section of Resolver](images/setup.png "Setup Section")
@@ -43,7 +41,7 @@ Here are a few designs that we feel capture the essence of what we require from 
 
 ![Settings Page of Resolver](images/settings.png "Settings Page")
 
-## 5. Software Design Principles (Chapter 6 Textbook)
+## 5. Software Design Principles
 
 ### Separation of Concerns 
 
