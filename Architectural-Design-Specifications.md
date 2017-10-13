@@ -33,9 +33,15 @@ Patterns that feature in this design include:
 
 Here are a few designs that we feel capture the essence of what we require from a user interface.
 
-![Screen Mock 1](http://dearvolt.com/imperium/mocks/Screen%20Mock%201.jpg)
+![Main Screen of Resolver](images/dashboard.png "Main Screen")
 
-![Screen Mock 2](http://dearvolt.com/imperium/mocks/Screen_Mocks_2_Main_1.jpg)
+![Setup Section of Resolver](images/setup.png "Setup Section")
+
+![Advanced Settings Section of Resolver](images/advanced-settings.png "Advanced Settings")
+
+![Navigation Menu of Resolver](images/navigation.png "Navigation Menu")
+
+![Settings Page of Resolver](images/settings.png "Settings Page")
 
 ## 5. Software Design Principles (Chapter 6 Textbook)
 
