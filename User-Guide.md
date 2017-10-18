@@ -91,7 +91,7 @@ The above image shows the setup section of the interface. Each of the labeled co
   3. This button opens a dialog with more hyper-parameters aimed at advanced users. Usually the default values will suffice
   4. The moment of truth: Once this button is clicked, the solving starts
 
-![Advanced Settings Section of Resolver](images/advanced-settings.png "Advanced Settings")
+![Advanced Settings Section of Resolver](https://i.imgur.com/YDCRM32.png "Advanced Settings")
 
 The Advanced Settings dialog is shown above. The parameters that can be specified here and in the standard Setup section are described in more details in the section About the Parameters.
 
